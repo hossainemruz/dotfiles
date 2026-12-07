@@ -9,9 +9,11 @@ minimum_release_age_excludes = [
   "codex",
   "oh-my-pi",
 ]
+trusted_config_paths = ["~/devcroft-next"]
 
 [settings.upgrade]
 auto_prune = false
+
 
 [tasks.up-all]
 description = "Update tools and converge system packages"
