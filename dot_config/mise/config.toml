@@ -47,7 +47,6 @@ adopt = true
 "brew:zsh-syntax-highlighting" = { version = "latest", os = "macos" }
 
 # Container tools
-"brew:podman" = { version = "latest", os = "macos" }
 "brew:colima" = { version = "latest", os = "macos" }
 "brew:docker" = { version = "latest", os = "macos" }
 "brew:docker-compose" = { version = "latest", os = "macos" }
@@ -74,7 +73,6 @@ adopt = true
 # Native macOS replacements for webapps.
 "brew-cask:chatgpt" = { version = "latest", os = "macos" }
 "brew-cask:claude" = { version = "latest", os = "macos" }
-"brew-cask:grammarly-desktop" = { version = "latest", os = "macos" }
 "brew-cask:notion" = { version = "latest", os = "macos" }
 "brew-cask:proton-drive" = { version = "latest", os = "macos" }
 "brew-cask:proton-mail" = { version = "latest", os = "macos" }
@@ -86,7 +84,6 @@ adopt = true
 
 # AI tooling.
 "brew:anomalyco/tap/opencode-v2" = { version = "latest", os = "macos" }
-"brew-cask:lm-studio" = { version = "latest", os = "macos" }
 
 # Flatpak apps for Linux machines. These are installed system-wide by mise's
 # flatpak backend (requires the flatpak CLI and the Flathub remote).
